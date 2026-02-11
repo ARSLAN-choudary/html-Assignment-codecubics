@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arslan Aslam - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@500;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind Theme Customization -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDark: '#0f172a',
+                        brandLight: '#38bdf8',
+                        bgLight: '#f8fafc',
+                        bgGray: '#e2e8f0'
+                    },
+                    fontFamily: {
+                        roboto: ['Roboto', 'sans-serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: 0 },
+                            '100%': { opacity: 1 },
+                        },
+                        slideInLeft: {
+                            '0%': { opacity: 0, transform: 'translateX(-50px)' },
+                            '100%': { opacity: 1, transform: 'translateX(0)' },
+                        },
+                        slideInRight: {
+                            '0%': { opacity: 0, transform: 'translateX(50px)' },
+                            '100%': { opacity: 1, transform: 'translateX(0)' },
+                        },
+                    },
+                    animation: {
+                        fadeIn: 'fadeIn 1s ease forwards',
+                        slideInLeft: 'slideInLeft 1s ease forwards',
+                        slideInRight: 'slideInRight 1s ease forwards',
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="font-roboto bg-bgLight text-[#1e293b]">
+
+    <!-- Header -->
+    <header
+        class="bg-brandDark text-white sticky top-0 z-50 shadow-lg p-6 flex flex-col md:flex-row md:justify-between md:items-center">
+        <h1 class="text-2xl md:text-3xl font-playfair mb-3 md:mb-0">Arslan Aslam</h1>
+        <nav class="flex gap-6 justify-center">
+            <a href="#aboutme" class="relative hover:text-brandLight transition">Home
+                <span
+                    class="absolute left-0 -bottom-1 h-[2px] w-0 bg-brandLight transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#skills" class="relative hover:text-brandLight transition">Skills</a>
+            <a href="#education" class="relative hover:text-brandLight transition">Education</a>
+            <a href="#contactme" class="relative hover:text-brandLight transition">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="space-y-20">
+
+        <!-- About Me -->
+        <section id="aboutme" class="px-6 md:px-16 py-16 animate-fadeIn">
+            <h2 class="text-3xl md:text-4xl font-montserrat mb-8 text-brandDark text-center md:text-left">About Me</h2>
+            <div class="flex flex-col-reverse md:flex-row items-center gap-10 md:gap-16">
+                <div class="flex-1 animate-slideInLeft space-y-4 text-[#334155] text-base md:text-lg">
+                    <p>Arslan Aslam is a passionate Frontend Developer with strong experience in React and Next.js,
+                        focused on building modern, responsive, and performance-driven web applications. He has hands-on
+                        experience working with APIs, Redux Toolkit, authentication flows, and scalable project
+                        structures. Along with React, he also has experience in Angular, making him adaptable across
+                        different frontend ecosystems.</p>
+                    <p>He is continuously improving his skills and actively working on real-world projects to sharpen
+                        his problem-solving and development abilities. From implementing protected routes and
+                        token-based authentication to managing global state and UI logic, he enjoys building clean and
+                        maintainable codebases.</p>
+                    <p>Arslan is goal-oriented, detail-focused, and eager to grow in a professional environment where he
+                        can contribute, learn, and build impactful digital products. He is currently seeking
+                        opportunities to work on challenging projects and expand his expertise in modern web
+                        technologies.</p>
+                </div>
+                <img class="flex-1 max-w-[400px] w-full rounded-xl shadow-lg animate-slideInRight"
+                    src="Assets/B612_20201214_214853_770.jpg" alt="Profile picture of Arslan Aslam">
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="px-6 md:px-16 py-16 bg-bgGray animate-fadeIn">
+            <h2 class="text-3xl md:text-4xl font-montserrat mb-8 text-brandDark text-center">Skills</h2>
+            <ul class="flex flex-wrap justify-center gap-5">
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    HTML</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    CSS</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    JavaScript</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    TypeScript</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    React.js</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    Next.js</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    Node.js</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    Express.js</li>
+                <li
+                    class="bg-brandDark text-white px-6 py-3 rounded-lg font-medium text-base md:text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">
+                    MongoDB</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="px-6 md:px-16 py-16 bg-[#f1f5f9] animate-fadeIn">
+            <h2 class="text-3xl md:text-4xl font-montserrat mb-8 text-brandDark text-center">Education</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 max-w-5xl mx-auto text-center md:text-left">
+                <div class="font-bold bg-brandDark text-white px-3 py-2 rounded-md">Degree</div>
+                <div class="font-bold bg-brandDark text-white px-3 py-2 rounded-md">Institution</div>
+                <div class="font-bold bg-brandDark text-white px-3 py-2 rounded-md">Year</div>
+                <div class="font-bold bg-brandDark text-white px-3 py-2 rounded-md">Grade / CGPA</div>
+
+                <div class="bg-bgGray px-3 py-2 rounded-md">Bachelor of Computer Science</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">University Name</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">2020 - 2024</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">3.5 CGPA</div>
+
+                <div class="bg-bgGray px-3 py-2 rounded-md">Intermediate (Pre-Engineering)</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">College Name</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">2018 - 2020</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">A Grade</div>
+
+                <div class="bg-bgGray px-3 py-2 rounded-md">Matriculation (Science)</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">School Name</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">2016 - 2018</div>
+                <div class="bg-bgGray px-3 py-2 rounded-md">A+ Grade</div>
+            </div>
+        </section>
+
+        <!-- Contact Me -->
+        <section id="contactme" class="px-6 md:px-16 py-16 animate-fadeIn">
+            <h2 class="text-3xl md:text-4xl font-montserrat mb-8 text-brandDark text-center">Contact Me</h2>
+            <form class="max-w-xl mx-auto flex flex-col gap-6">
+                <input type="text" placeholder="Name" required
+                    class="px-4 py-3 border border-gray-400 rounded-lg focus:outline-none focus:ring-2 focus:ring-brandLight">
+                <input type="email" placeholder="Email" required
+                    class="px-4 py-3 border border-gray-400 rounded-lg focus:outline-none focus:ring-2 focus:ring-brandLight">
+                <textarea rows="5" placeholder="Message" required
+                    class="px-4 py-3 border border-gray-400 rounded-lg focus:outline-none focus:ring-2 focus:ring-brandLight"></textarea>
+                <button type="submit"
+                    class="px-6 py-3 bg-brandDark text-white rounded-lg font-medium text-lg transition transform hover:-translate-y-1 hover:bg-brandLight">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brandDark text-[#e2e8f0] py-10 text-center">
+        <p>&copy; 2026 Arslan Aslam. All Rights Reserved.</p>
+        <address class="mt-4">
+            <ul class="flex justify-center gap-6 list-none">
+                <li><a href="https://www.linkedin.com/in/arslan-aslam-557511324/" target="_blank"
+                        class="hover:text-brandLight transition">LinkedIn</a></li>
+                <li><a href="https://github.com/ARSLAN-choudary" target="_blank"
+                        class="hover:text-brandLight transition">GitHub</a></li>
+                <li><a href="mailto:arslanchoudary23@gmail.com" class="hover:text-brandLight transition">Email</a></li>
+            </ul>
+        </address>
+    </footer>
+
+</body>
+
+</html>
